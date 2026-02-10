@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me - PortfolioPro</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    {% include 'navbar.html' %}
+    
+    <div class="container">
+        <div class="page-header">
+            <h1>About Me</h1>
+            <p class="subtitle">Get to know more about my journey and expertise</p>
+        </div>
+
+        <div class="about-content">
+            <div class="about-image">
+                <img src="{% static 'images/2.jpg' %}" alt="Profile Picture">
+            </div>
+            <div class="about-text">
+                <h2>{{ name }}</h2>
+                <h3 class="about-title">{{ title }}</h3>
+                <p class="about-description">{{ description }}</p>
+                
+                <div class="info-box">
+                    <h4>🎓 Education</h4>
+                    <p>{{ education }}</p>
+                </div>
+                
+                <div class="info-box">
+                    <h4>💼 Experience</h4>
+                    <p>{{ experience }}</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="skills-section">
+            <h2>Technical Skills</h2>
+            <div class="skills-grid">
+                {% for skill in skills %}
+                <div class="skill-tag">{{ skill }}</div>
+                {% endfor %}
+            </div>
+        </div>
+
+        <div class="timeline-section">
+            <h2>Professional Journey</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-date">2026 - Present</div>
+                    <h3>Full Stack Developer</h3>
+                    <p>Working on multiple Django projects, implementing features, and optimizing performance.</p>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">2025 - 2026</div>
+                    <h3>Web Developer</h3>
+                    <p>Developed responsive websites and web applications using modern frameworks and technologies.</p>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">2024 - 2025</div>
+                    <h3>Learning & Projects</h3>
+                    <p>Completed various online courses and built personal projects to strengthen programming skills.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2026 PortfolioPro. Built with Django & Love ❤️</p>
+    </footer>
+</body>
+</html>

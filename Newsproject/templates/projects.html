@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects - PortfolioPro</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    {% include 'navbar.html' %}
+    
+    <div class="container">
+        <div class="page-header">
+            <h1>My Projects</h1>
+            <p class="subtitle">Showcasing my work in {{ project_type }}</p>
+        </div>
+
+        <div class="projects-grid">
+            <!-- Project 1 -->
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="{% static 'images/project1.jpg' %}" alt="{{ project1_title }}">
+                    <div class="project-overlay">
+                        <span class="badge">Featured</span>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3>{{ project1_title }}</h3>
+                    <p>{{ project1_desc }}</p>
+                    <div class="tech-stack">
+                        <strong>Technologies:</strong> {{ project1_tech }}
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="btn-small">View Demo</a>
+                        <a href="#" class="btn-small btn-outline">GitHub</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="{% static 'images/project2.jpg' %}" alt="{{ project2_title }}">
+                    <div class="project-overlay">
+                        <span class="badge">Popular</span>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3>{{ project2_title }}</h3>
+                    <p>{{ project2_desc }}</p>
+                    <div class="tech-stack">
+                        <strong>Technologies:</strong> {{ project2_tech }}
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="btn-small">View Demo</a>
+                        <a href="#" class="btn-small btn-outline">GitHub</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="{% static 'images/project3.jpg' %}" alt="{{ project3_title }}">
+                    <div class="project-overlay">
+                        <span class="badge">Recent</span>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3>{{ project3_title }}</h3>
+                    <p>{{ project3_desc }}</p>
+                    <div class="tech-stack">
+                        <strong>Technologies:</strong> {{ project3_tech }}
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="btn-small">View Demo</a>
+                        <a href="#" class="btn-small btn-outline">GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="more-projects">
+            <h3>Want to see more?</h3>
+            <p>Check out my GitHub profile for more projects and contributions!</p>
+            <a href="#" class="btn btn-primary">Visit GitHub Profile</a>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2026 PortfolioPro. Built with Django & Love ❤️</p>
+    </footer>
+</body>
+</html>

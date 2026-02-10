@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PortfolioPro - Home</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    {% include 'navbar.html' %}
+    
+    <div class="hero-section">
+        <div class="hero-content">
+            <h1 class="hero-title">Welcome to My Portfolio</h1>
+            <p class="hero-subtitle">Full Stack Developer | Django Expert | Problem Solver</p>
+            <div class="hero-buttons">
+                <a href="{% url 'projects' %}" class="btn btn-primary">View Projects</a>
+                <a href="{% url 'contact' %}" class="btn btn-secondary">Get in Touch</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="{% static 'images/1.png' %}" alt="Developer Workspace">
+        </div>
+    </div>
+
+    <div class="features-section">
+        <h2 class="section-title">What I Do</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">💻</div>
+                <h3>Web Development</h3>
+                <p>Building responsive and dynamic websites using modern technologies like Django, HTML, CSS, and JavaScript.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🎨</div>
+                <h3>UI/UX Design</h3>
+                <p>Creating beautiful and user-friendly interfaces with focus on user experience and modern design principles.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">⚡</div>
+                <h3>Performance</h3>
+                <p>Optimizing applications for speed, efficiency, and scalability to deliver the best user experience.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="cta-section">
+        <h2>Ready to Start Your Project?</h2>
+        <p>Let's work together to bring your ideas to life!</p>
+        <a href="{% url 'contact' %}" class="btn btn-primary">Contact Me</a>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2026 PortfolioPro. Built with Django & Love ❤️</p>
+    </footer>
+</body>
+</html>
